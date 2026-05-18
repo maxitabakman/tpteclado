@@ -11,7 +11,11 @@ public class key : MonoBehaviour
     }
     void OnMouseDown()    {
         Debug.Log("click en " + gameObject.name);
-       
+       transform.Translate (0,-1,0);
+    }
+    void OnMouseUp()    {
+        Debug.Log("click en " + gameObject.name);
+       transform.Translate (0,1,0);
     }
 
     // Update is called once per frame
