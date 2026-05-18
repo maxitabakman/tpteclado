@@ -8,9 +8,9 @@ public class keyboard_manager : MonoBehaviour
     public int hola;
     void Start()
     {
-        hola =  new Random.next(1, 33); 
+        hola =   Random.Range(1, 33); 
        keys =GameObject.FindObjectsOfType<key>();
-       Destroy (key[hola]);   
+       Destroy (keys[hola]);   
        }
 
     // Update is called once per frame
